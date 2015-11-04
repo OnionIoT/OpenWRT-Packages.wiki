@@ -12,7 +12,7 @@ $ apt-get install -y subversion build-essential libncurses5-dev zlib1g-dev gawk 
 
 ```
 $ git clone git://git.openwrt.org/openwrt.git
-$ cd openwrtevernote:///view/1434696247/s567/edc62026-49b6-4a74-a2aa-a5b6d4b2d90b/edc62026-49b6-4a74-a2aa-a5b6d4b2d90b/
+$ cd openwrt
 ```
 
 ## Step 3: Update Feeds
